@@ -1,0 +1,154 @@
+{
+  "products": [
+    {
+      "id": "p1",
+      "name": "Oxidised Silver Earring Combo",
+      "price": 999,
+      "category": "Oxidised Silver",
+      "description": "A beautifully detailed piece selected to bring effortless charm to your everyday and festive looks.",
+      "image": "/assets/oxidised-earrings-1.jpeg"
+    },
+    {
+      "id": "p13",
+      "name": "Designer Oxidised Earring Gift Set",
+      "price": 1199,
+      "category": "Oxidised Silver",
+      "description": "A beautifully detailed piece selected to bring effortless charm to your everyday and festive looks.",
+      "image": "/assets/oxidised-earrings-1.jpeg"
+    },
+    {
+      "id": "p14",
+      "name": "Premium Jewellery Organiser Box",
+      "price": 649,
+      "category": "Jewellery Storage",
+      "description": "A beautifully detailed piece selected to bring effortless charm to your everyday and festive looks.",
+      "image": "/assets/jewellery-box.jpeg"
+    },
+    {
+      "id": "p15",
+      "name": "Everyday Oxidised Earring Pair",
+      "price": 449,
+      "category": "Oxidised Silver",
+      "description": "A beautifully detailed piece selected to bring effortless charm to your everyday and festive looks.",
+      "image": "/assets/oxidised-earrings-2.jpeg"
+    }
+  ],
+  "orders": [
+    {
+      "id": "SSC-9644394",
+      "createdAt": "2026-08-23T15:40:44.394Z",
+      "customer": {
+        "name": "gaurav kumar",
+        "phone": "8505009923",
+        "address": "qwerty"
+      },
+      "items": [
+        {
+          "id": "p1",
+          "name": "Oxidised Silver Earring Combo",
+          "price": 999,
+          "category": "Oxidised Silver",
+          "description": "A beautifully detailed piece selected to bring effortless charm to your everyday and festive looks.",
+          "image": "/assets/oxidised-earrings-1.jpeg",
+          "qty": 2
+        }
+      ],
+      "total": 1998,
+      "status": "Payment pending"
+    },
+    {
+      "id": "SSC-8969219",
+      "createdAt": "2026-08-23T15:29:29.219Z",
+      "customer": {
+        "name": "gaurav kumar",
+        "phone": "8505009923",
+        "address": "krishna nagar"
+      },
+      "items": [
+        {
+          "id": "p4",
+          "name": "Traditional Oxidised Earrings Collection",
+          "price": 799,
+          "category": "Oxidised Silver",
+          "description": "A beautifully detailed piece selected to bring effortless charm to your everyday and festive looks.",
+          "image": "/assets/oxidised-earrings-3.jpeg",
+          "qty": 1
+        }
+      ],
+      "total": 799,
+      "status": "Payment pending"
+    },
+    {
+      "id": "SSC-8470486",
+      "createdAt": "2026-08-23T15:21:10.486Z",
+      "customer": {
+        "name": "gaurav kumar",
+        "phone": "8505009923",
+        "address": "345678"
+      },
+      "items": [
+        {
+          "id": "p1",
+          "name": "Oxidised Silver Earring Combo",
+          "price": 999,
+          "category": "Oxidised Silver",
+          "description": "A beautifully detailed piece selected to bring effortless charm to your everyday and festive looks.",
+          "image": "/assets/oxidised-earrings-1.jpeg",
+          "qty": 1
+        }
+      ],
+      "total": 999,
+      "status": "Payment pending"
+    },
+    {
+      "id": "SSC-7886538",
+      "createdAt": "2026-08-23T15:11:26.538Z",
+      "customer": {
+        "name": "gaurav kumar",
+        "phone": "8505009923",
+        "address": "47 krishna nagar"
+      },
+      "items": [
+        {
+          "id": "p1",
+          "name": "Oxidised Silver Earring Combo",
+          "price": 999,
+          "category": "Oxidised Silver",
+          "description": "A beautifully detailed piece selected to bring effortless charm to your everyday and festive looks.",
+          "image": "/assets/oxidised-earrings-1.jpeg",
+          "qty": 1
+        }
+      ],
+      "total": 999,
+      "status": "Payment pending"
+    },
+    {
+      "id": "SSC-7066404",
+      "createdAt": "2026-08-23T14:57:46.404Z",
+      "customer": {
+        "name": "gaurav kumar",
+        "phone": "8505009923",
+        "address": "47 krishna nagar"
+      },
+      "items": [
+        {
+          "id": "p1",
+          "name": "Oxidised Silver Earring Combo",
+          "price": 999,
+          "category": "Oxidised Silver",
+          "description": "A beautifully detailed piece selected to bring effortless charm to your everyday and festive looks.",
+          "image": "/assets/oxidised-earrings-1.jpeg",
+          "qty": 1
+        }
+      ],
+      "total": 999,
+      "status": "Payment pending"
+    }
+  ],
+  "settings": {
+    "whatsapp": "8859919249",
+    "upiId": "8859919249-4@ybl",
+    "qrImage": "/assets/phonepe-qr.jpeg",
+    "qrSize": ""
+  }
+}
